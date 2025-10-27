@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compteur de texte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Compteur de texte</h1>
+
+  <textarea id="texte" placeholder="Écris ton texte ici..."></textarea>
+
+  <div class="stats">
+    <p>Caractères : <span id="chars">0</span></p>
+    <p>Mots : <span id="words">0</span></p>
+    <p>Phrases : <span id="sentences">0</span></p>
+  </div>
+
+  <label>
+    <input type="checkbox" id="noSpaces"> Exclure les espaces
+  </label>
+
+  <script src="interactCop.js"></script>
+</body>
+</html>
